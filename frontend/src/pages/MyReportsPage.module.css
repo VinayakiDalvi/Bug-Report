@@ -1,0 +1,20 @@
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.container h1 {
+  color: #111827;
+  margin-bottom: 24px;
+}
+
+.list {
+  margin-top: 24px;
+}
+
+.empty {
+  text-align: center;
+  color: #6b7280;
+  padding: 40px;
+}

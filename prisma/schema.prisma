@@ -1,0 +1,76 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id String @id @default(uuid())
+  name String
+  email String @unique
+  password String
+  createdAt DateTime @default(now())
+  role UserRole @default(TESTER)
+  // Relations
+  bugs Bug[]          @relation("BugReporter")
+  bugReports BugReport[]
+}
+
+model Bug {
+  id String @id @default(uuid())
+  title String
+  description String? // Optional - detailed bug description
+  severity BugSeverity @default(MEDIUM) // Severity level
+  affectedComponent String? // Component/module where bug was found
+  reportedBy String
+  createdAt DateTime @default(now())
+  status BugStatus @default(REPORTED)
+  // Relations
+  reporter User @relation("BugReporter", fields: [reportedBy], references: [id], onDelete: Cascade)
+  reports BugReport[]
+}
+
+model BugReport {
+  id String @id @default(uuid())
+  userId String
+  bugId String
+  status BugStatus @default(REPORTED) // Status of bug tracking
+  severity BugSeverity @default(MEDIUM) // Severity for this report
+  notes String? // Additional notes/reproduction steps
+  createdAt DateTime @default(now())
+  updatedAt DateTime @default(now())
+
+  // Relations
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  bug Bug @relation(fields: [bugId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, bugId])
+}
+
+enum BugStatus {
+  REPORTED
+  IN_PROGRESS
+  RESOLVED
+  CLOSED
+}
+
+enum BugSeverity {
+  CRITICAL
+  HIGH
+  MEDIUM
+  LOW
+}
+
+enum UserRole {
+  ADMIN
+  TESTER
+  DEVELOPER
+}

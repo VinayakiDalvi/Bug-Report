@@ -1,0 +1,24 @@
+{
+  "name": "bug-tracking-system",
+  "version": "1.0.0",
+  "description": "Backend API for Bug Tracking & Severity Management System - A comprehensive quality assurance tool for managing software defects, tracking bug status, and prioritizing issues by severity.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon src/server.js",
+    "seed:bugs": "node prisma/seed.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@prisma/client": "^6.19.3",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "nodemon": "^3.1.14",
+    "prisma": "^6.19.3",
+    "zod": "^4.4.3"
+  }
+}

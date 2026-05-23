@@ -1,0 +1,94 @@
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.header {
+  margin-bottom: 12px;
+}
+
+.header h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.125rem;
+  color: #111827;
+}
+
+.badges {
+  display: flex;
+  gap: 8px;
+}
+
+.form {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.group {
+  margin-bottom: 12px;
+}
+
+.group label {
+  display: block;
+  margin-bottom: 4px;
+  color: #111827;
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+.group select,
+.group textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-family: inherit;
+}
+
+.group select:focus,
+.group textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.actions button {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+  background-color: #2563eb;
+  color: white;
+}
+
+.actions button:hover {
+  background-color: #1d4ed8;
+}
+
+.cancel {
+  background-color: #ffffff;
+  color: #111827;
+  border: 1px solid #e5e7eb;
+}
+
+.cancel:hover {
+  background-color: #f3f4f6;
+}
+
+.danger {
+  background-color: #dc2626;
+}
+
+.danger:hover {
+  background-color: #b91c1c;
+}

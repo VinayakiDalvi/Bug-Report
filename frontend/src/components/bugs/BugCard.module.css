@@ -1,0 +1,37 @@
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.card:hover {
+  border-color: #2563eb;
+}
+
+.title {
+  margin: 0 0 12px 0;
+  font-size: 1.125rem;
+  color: #111827;
+}
+
+.badges {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.component {
+  margin: 8px 0;
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.reporter {
+  margin: 8px 0 0 0;
+  color: #6b7280;
+  font-size: 0.875rem;
+}

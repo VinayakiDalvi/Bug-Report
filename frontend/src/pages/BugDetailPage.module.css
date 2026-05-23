@@ -1,0 +1,108 @@
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.backBtn {
+  background-color: transparent;
+  color: #2563eb;
+  border: none;
+  padding: 0;
+  margin-bottom: 24px;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.backBtn:hover {
+  text-decoration: underline;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  margin: 0 0 12px 0;
+  color: #111827;
+}
+
+.badges {
+  display: flex;
+  gap: 8px;
+}
+
+.detail {
+  margin: 12px 0;
+  color: #111827;
+  line-height: 1.5;
+}
+
+.reports {
+  margin: 24px 0;
+  padding: 16px;
+  background-color: #f9fafb;
+  border-radius: 6px;
+}
+
+.reports h3 {
+  margin: 0 0 12px 0;
+  color: #111827;
+}
+
+.reports ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.reports li {
+  padding: 8px 0;
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.actions button {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.primary {
+  background-color: #2563eb;
+  color: white;
+}
+
+.primary:hover:not(:disabled) {
+  background-color: #1d4ed8;
+}
+
+.danger {
+  background-color: #dc2626;
+  color: white;
+}
+
+.danger:hover:not(:disabled) {
+  background-color: #b91c1c;
+}
+
+.actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

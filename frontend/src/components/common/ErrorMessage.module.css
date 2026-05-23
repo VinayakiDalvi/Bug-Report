@@ -1,0 +1,8 @@
+.error {
+  background-color: #fecaca;
+  color: #dc2626;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  border: 1px solid #dc2626;
+}
